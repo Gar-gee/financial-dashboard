@@ -1,14 +1,19 @@
 # financial-dashboard Power BI
 **Project Overview**
+
 This project analyzes financial performance using Power BI and a synthetic dataset containing 1,500 transaction records.
 
 **Key KPIs**
 
-
 Total Revenue
+
 Total Expenses
+
 Net Profit
+
 Profit Margin
+
+
 Transaction Count
 Dashboard Features
 Monthly revenue and expense trends
