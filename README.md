@@ -3,6 +3,8 @@
 This project analyzes financial performance using Power BI and a synthetic dataset containing 1,500 transaction records.
 
 **Key KPIs**
+
+
 Total Revenue
 Total Expenses
 Net Profit
