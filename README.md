@@ -1,5 +1,5 @@
-# financial-dashboardFinance Analytics Dashboard | Power BI
-Project Overview
+# financial-dashboard Power BI
+**Project Overview**
 This project analyzes financial performance using Power BI and a synthetic dataset containing 1,500 transaction records.
 
 **Key KPIs**
