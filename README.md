@@ -42,6 +42,6 @@ Dataset
 
 The dataset contains transaction dates, departments, categories, regions, amounts, payment methods, and transaction statuses.
 
-***Objective**
+**Objective**
 
 To monitor financial performance and support data-driven decision-making.
